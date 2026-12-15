@@ -16,5 +16,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Register CI gate
-        run: echo "CI gate registered!"
+      - name: Run ledger verification gate
+        run: ./scripts/verify_ledger.sh

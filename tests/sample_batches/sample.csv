@@ -1,0 +1,6 @@
+tx_id,category,status,amount
+TX1,electronics,approved,420
+TX2,electronics,flagged,310
+TX3,food,approved,780
+TX4,travel,approved,1100
+TX5,travel,declined,880
